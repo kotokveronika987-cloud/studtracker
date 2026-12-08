@@ -28,3 +28,4 @@
 - Огієвич Лілія — frontend (структура сайту, верстка)
 - Карповець Діана — frontend (дизайн, стилі)
 - Тимошицька Софія — QA (перевірка якості сторінок)
+https://kotokveronika987-cloud.github.io/studtracker/
